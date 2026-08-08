@@ -16659,6 +16659,17 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 })();
 
 </script>
+  <!-- RedTrack conversion: View_DTC -->
+  <script>
+  (function(){
+    function param(n){try{return new URLSearchParams(location.search).get(n)||"";}catch(e){return "";}}
+    var clickid=param("cid")||param("clickid")||param("rtkclickid")||param("rtkcid");
+    if(!clickid)return;
+    var u="https://27pog.ttrk.io/postback?clickid="+encodeURIComponent(clickid)+"&type=View_DTC";
+    (new Image()).src=u;
+  })();
+  </script>
+  <!-- RedTrack conversion: View_DTC -->
 </body>
 
 
